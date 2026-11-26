@@ -44,3 +44,5 @@ This project is for demonstration purposes, so we want to keep things simple.
 - 2Mb image upload limit
 - Use the BC Design System as much as possible. Use the supported components and
   the correct tokens wherever possible.
+- While this is just a demo, let's make sure all moving parts/form fields appear
+  to work (such as file upload, displaying images, validation, etc)
