@@ -19,13 +19,16 @@ get out of their control
   - The lizard's name
   - An image
   - Hatching date
-  - Country of Origin
+  - Country of Origin (Short, example list)
   - Payment Information for the licensing registration fee
   - A legal disclosure checkbox that you can sign off with that tells the
     registry that you agree to the terms of responsible lizard ownership and are
     prepared to pay your fines if you fail to be a responsible lizard owner.
+    - The copy can read "I agree to be a responsible lizard owner and will
+      submit to the consequences if I am not."
 - Use the BC Design System as much as possible. Use the supported components and
   the correct tokens wherever possible.
+- The cost to register a lizard should be $4
 
 ## Technical Implementation
 
@@ -35,6 +38,8 @@ This project is for demonstration purposes, so we want to keep things simple.
 - Use a simple express back-end to process the login/registration flows
 - SQLite for data storage, including the image BLOBs so we don't have to deal
   with the filesystem for a demo.
-- Use the most reasonable, unauthenticated SMTP solution that is express
-  compatible for the one-time code generation and let the expiry be very relaxed
-  (15 minutes)
+- The registration & login flow should be mocked to appear working without
+  implementing the moving parts to set up a mail server.
+- Typescript is the better choice over JavaScript
+- Don't make useless comments
+- 2Mb image upload limit
