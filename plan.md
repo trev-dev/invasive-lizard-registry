@@ -23,11 +23,10 @@ get out of their control
   - Payment Information for the licensing registration fee
   - A legal disclosure checkbox that you can sign off with that tells the
     registry that you agree to the terms of responsible lizard ownership and are
-    prepared to pay your fines if you fail to be a responsible lizard owner.
+    prepared to pay your fines if you fail to be a responsible lizard owner
     - The copy can read "I agree to be a responsible lizard owner and will
       submit to the consequences if I am not."
-- Use the BC Design System as much as possible. Use the supported components and
-  the correct tokens wherever possible.
+- Feel free to use creative, tongue-in-cheek copy for the Landing page
 - The cost to register a lizard should be $4
 
 ## Technical Implementation
@@ -43,3 +42,5 @@ This project is for demonstration purposes, so we want to keep things simple.
 - Typescript is the better choice over JavaScript
 - Don't make useless comments
 - 2Mb image upload limit
+- Use the BC Design System as much as possible. Use the supported components and
+  the correct tokens wherever possible.
